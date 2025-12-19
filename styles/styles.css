@@ -1,0 +1,351 @@
+body {
+  font-family: Arial;
+}
+
+/* GENERAL STYLING START */
+h1,
+h2,
+h3 {
+  color: #00945f;
+}
+
+p {
+  color: #666666;
+}
+
+/* GENERAL STYLING END */
+
+/* HEADER & NAV START */
+.header {
+  width: 100%;
+  background-image: url('../assets/loan-officer.png');
+  max-height: 575px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: 0 25px;
+  background-repeat: no-repeat;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  height: 168px;
+  background: white;
+}
+
+.trapezoid {
+  border-bottom: 700px solid #005944;
+  border-left: 200px solid transparent;
+  border-right: 0 solid transparent;
+  height: 0;
+  width: 50%;
+  margin-left: auto;
+  transform: translateX(150px);
+  opacity: 0.8;
+}
+
+.header-logo-image,
+.investments-section,
+.grid-container,
+.loans-section,
+.quotes-section,
+.footer {
+  margin: 0 1.5rem;
+}
+
+@media (max-width: 767px) {
+  .header {
+    background-image: url('../assets/loan-officer-mobile.png');
+
+    background-size: contain;
+    background-position: 0 80px;
+    min-height: 350px;
+    margin-bottom: -1.5rem;
+  }
+
+  nav {
+    max-height: 80px;
+    justify-content: center;
+  }
+
+  .trapezoid {
+    display: none;
+  }
+
+  .header-logo-image,
+  .investments-section,
+  .grid-container,
+  .loans-section,
+  .quotes-section,
+  .footer {
+    margin: 0 1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .header {
+    max-height: 450px;
+    background-position: 0 90px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .header {
+    max-height: 500px;
+    background-position: 0 50px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1919px) {
+  .header {
+    max-height: 575px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .header {
+    max-height: 800px;
+    background-position: 0 -100px;
+  }
+}
+/* HEADER & NAV END */
+
+/* INVESTMENTS START */
+.investments-section h2,
+.advantages-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 3rem;
+}
+
+.investments-section hr,
+.advantages-section hr {
+  width: 80px;
+  height: 1px;
+  background-color: #00945f;
+  margin: 1.25rem auto;
+}
+
+.investments-section p,
+.grid-container p {
+  line-height: 1.75rem;
+}
+
+.investments-section p {
+  margin-bottom: 2rem;
+}
+
+.investments-section .link-container {
+  text-align: center;
+}
+
+.investments-section a {
+  display: inline-block;
+  background: #e97300;
+  padding: 12px 25px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: white;
+}
+
+.investments-section a:hover,
+.investments-section a:focus {
+  background: #b55a00;
+}
+/* INVESTMENTS END */
+
+/* CITIZENS ADVANTAGE WITH GRID START */
+.grid-container {
+  display: grid;
+  margin-top: 2.5rem;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+    grid-gap: 0;
+  }
+}
+
+.grid-container h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.grid-item {
+  padding-bottom: 60px;
+}
+
+@media (max-width: 767px) {
+  .grid-item {
+    padding-bottom: 50px;
+  }
+
+  .grid-item:last-child {
+    padding-bottom: 40px;
+  }
+}
+
+.grid-item p {
+  margin-bottom: 0.5rem;
+}
+
+.grid-item a {
+  color: #9ab65e;
+  text-decoration: none;
+}
+
+.grid-item a:hover,
+.grid-item a:focus {
+  color: #758b45;
+}
+
+.loans-section h2 {
+  font-size: 1.5rem;
+  padding: 1rem 0;
+  background: #00945f;
+  color: #fff;
+  text-align: center;
+}
+
+.loans-section p {
+  background: #ebf7f5;
+  padding: 2rem 3.5rem;
+  line-height: 1.75rem;
+  margin-bottom: 2.5rem;
+}
+@media (max-width: 767px) {
+  .loans-section h2,
+  .loans-section p {
+    padding: 1rem;
+  }
+}
+/* CITIZENS ADVANTAGE WITH GRID END */
+
+/* QUOTES START */
+.quotes-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 10rem;
+}
+
+.quote {
+  flex: 1;
+  max-width: 15%;
+  text-align: center;
+  padding: 0 3rem;
+}
+
+.quote:nth-child(2) {
+  max-width: 35%;
+}
+
+@media (max-width: 767px) {
+  .quote:nth-child(2) {
+    max-width: 60%;
+    margin: 0 auto;
+    padding: 2.5rem;
+  }
+
+  .quotes-section {
+    margin-bottom: 6rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .quotes-section {
+    justify-content: center;
+  }
+  .quote {
+    min-width: 75%;
+  }
+
+  .quote:nth-child(2) {
+    padding: 2.5rem;
+  }
+}
+
+.quote img {
+  padding-bottom: 0.75rem;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .quote img {
+    height: 115px;
+  }
+}
+
+.quote-icon {
+  font-size: 30px;
+}
+
+.quote blockquote {
+  font-style: italic;
+  line-height: 1.75rem;
+  margin-bottom: 0.8rem;
+}
+
+.quote-author {
+  color: #44b89b;
+  line-height: 1.75rem;
+}
+
+.quote p {
+  position: relative;
+}
+
+.quote p:first-child::before {
+  content: '"';
+  font-size: 5rem;
+  position: absolute;
+  top: 0;
+  left: -30px;
+}
+
+@media (max-width: 768px) {
+  .quote {
+    max-width: 100%;
+  }
+}
+/* QUOTES END */
+
+/* FOOTER START */
+.footer-divider {
+  height: 1px;
+  background-color: #00945f;
+}
+
+.footer {
+  margin-bottom: 2.5rem;
+}
+
+.footer .social-icons {
+  margin: 2rem 0;
+}
+
+.footer p,
+.footer a {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.footer a:visited {
+  color: #666;
+}
+
+.footer .footer-text {
+  margin-bottom: 2rem;
+}
+
+.footer .footer-text a {
+  color: #666;
+}
+
+.footer .footer-links a {
+  text-decoration: none;
+  color: #000;
+}
+/* FOOTER END */
